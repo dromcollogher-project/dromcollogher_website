@@ -1,6 +1,6 @@
 # Dromcollogher Broadford Community Employment Scheme
 
-Marketing website for the Dromcollogher, Broadford and Ashford/Raheenagh Community Employment schemes (West Limerick & North Cork).
+Website for the Dromcollogher, Broadford and Ashford/Raheenagh Community Employment schemes (West Limerick & North Cork).
 
 Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript** and **Tailwind CSS 4** (with shadcn/ui-style components on top of `@base-ui/react`).
 
