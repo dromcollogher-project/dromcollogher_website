@@ -1,0 +1,35 @@
+groups:
+  - number: "01"
+    label: Care & support
+    title: Looking after one another
+    icon: heartHandshake
+    tone: bg-secondary
+    items:
+      - Dromcollogher Daycare Centre
+      - Meals on Wheels
+  - number: "02"
+    label: Tidy towns & heritage
+    title: Proud of our place
+    icon: sparkles
+    tone: bg-accent/45
+    items:
+      - Dromcollogher Tidy Towns
+      - Ashford Tidy Towns
+      - St. Ita's Graveyard & Mass Rock
+  - number: "03"
+    label: Amenities & development
+    title: Growing together
+    icon: house
+    tone: bg-muted
+    items:
+      - Broadford Community Support
+      - '"Ash" Community Centre'
+      - Garrienderk Community Development
+  - number: "04"
+    label: Sport & retail
+    title: Active local connections
+    icon: users
+    tone: bg-secondary/70
+    items:
+      - Killeedy GAA
+      - Vision Ireland Shop, Charleville

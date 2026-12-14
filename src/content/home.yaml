@@ -1,0 +1,38 @@
+seoTitle: ''
+seoDescription: ''
+heroBadge: Community Employment · West Limerick & North Cork
+heroTitle: Good work
+heroTitleHighlight: Stronger communities
+heroSubtitle: 'Meaningful work and practical training, rooted in the places we call home. One scheme supporting Dromcollogher, Broadford and Ashford/Raheenagh.'
+heroPrimaryCta:
+  label: Explore opportunities
+  href:
+    discriminant: internal
+    value: '#contact'
+heroSecondaryCta:
+  label: Get to know us
+  href:
+    discriminant: internal
+    value: '#about'
+aboutEyebrow: About the scheme
+aboutHeading: Rooted here.
+aboutHeadingHighlight: Growing together.
+aboutLead: 'The Dromcollogher, Broadford and Ashford/Raheenagh Community Employment schemes work together as one connected team.'
+aboutBody: 'Our participants support the places that matter most, from care and meals to tidy towns, sport and local development. Along the way, they build skills, confidence and a pathway to their next opportunity.'
+aboutLinkLabel: See the communities we support
+aboutLinkHref:
+  discriminant: internal
+  value: '#groups'
+heading: Latest from our community
+description: 'A closer look at the people, places and opportunities that bring the scheme to life.'
+featuredStories:
+  - ce-scheme-dromcollogher-broadford-ce-scheme
+  - day-care-centre
+  - dromcollogher-broadford-ce-scheme-human-resource-management
+  - impotance-of-good-nutrition-in-seniors
+  - meals-on-wheels
+  - training
+contactHeading: Let’s talk about
+contactHeadingHighlight: your next step.
+contactIntro: 'Thinking about joining the scheme, looking for a placement, or hoping to support the work? We’d be glad to hear from you.'
+blocks: []

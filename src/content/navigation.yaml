@@ -1,0 +1,51 @@
+links:
+  - label: About
+    href:
+      discriminant: internal
+      value: '#about'
+  - label: Stories
+    href:
+      discriminant: internal
+      value: '#stories'
+  - label: Communities
+    href:
+      discriminant: internal
+      value: '#groups'
+  - label: Roles
+    href:
+      discriminant: internal
+      value: '#roles'
+  - label: Resources
+    href:
+      discriminant: internal
+      value: '#resources'
+schemeLinks:
+  - label: CE Scheme
+    href:
+      discriminant: story
+      value: ce-scheme-dromcollogher-broadford-ce-scheme
+  - label: Human Resources
+    href:
+      discriminant: story
+      value: dromcollogher-broadford-ce-scheme-human-resource-management
+  - label: Training
+    href:
+      discriminant: story
+      value: training
+  - label: Meals on Wheels
+    href:
+      discriminant: story
+      value: meals-on-wheels
+  - label: Day Care Centre
+    href:
+      discriminant: story
+      value: day-care-centre
+  - label: Volunteers
+    href:
+      discriminant: story
+      value: volunteers
+  - label: Nutrition in Seniors
+    href:
+      discriminant: story
+      value: impotance-of-good-nutrition-in-seniors
+footerLinks: []
