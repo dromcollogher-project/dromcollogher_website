@@ -8,5 +8,18 @@ export const metadata: Metadata = {
 
 export default async function Layout({ children }: { children: ReactNode }) {
   await requireAdminPage("/keystatic");
-  return <>{children}</>;
+  return (
+    <>
+      <style>{`
+        [data-testid="branch-selector"],
+        .branch-dropdown,
+        .branch-selector,
+        div:has(> input[aria-label="Current branch"]),
+        [aria-label="Current branch"] {
+          display: none !important;
+        }
+      `}</style>
+      {children}
+    </>
+  );
 }
