@@ -6,7 +6,6 @@ out/
 .vercel
 .env
 .env.*
-!.env.example
 *.log
 Summary.md
 Agent.md
