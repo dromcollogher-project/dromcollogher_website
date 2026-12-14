@@ -1,0 +1,9 @@
+title: Getting started
+description: Helpful information for your first days on the scheme.
+icon: clipboard
+links:
+  - label: Employee handbook
+    href:
+      discriminant: internal
+      value: /employee-handbook.txt
+    download: true

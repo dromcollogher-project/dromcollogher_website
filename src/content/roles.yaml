@@ -1,0 +1,10 @@
+roles:
+  - category: Environment & care
+    title: "Environmental worker · Maintenance worker"
+    icon: leaf
+  - category: Hospitality & support
+    title: "Caterer · Housekeeper · Carer"
+    icon: heartHandshake
+  - category: Operations & services
+    title: "Payroll · Radio · Retail · Driver"
+    icon: radio

@@ -1,0 +1,9 @@
+title: Training & support
+description: 'Build skills, confidence and a plan for your next step.'
+icon: sparkles
+links:
+  - label: Latest courses & training
+    href:
+      discriminant: internal
+      value: /training
+    download: false

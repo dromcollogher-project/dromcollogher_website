@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+.DS_Store
+*.tsbuildinfo
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+Summary.md
+Agent.md
+AGENTS.md
+.idea/
+.git-history-backup/
