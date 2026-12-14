@@ -94,7 +94,7 @@ function sectionToneField() {
 
 export default config({
   cloud: {
-    project: process.env.NEXT_PUBLIC_KEYSTATIC_CLOUD_PROJECT || "your-org/your-project",
+    project: "droom/dromcollogher",
   },
   ui: {
     brand: { name: "Dromcollogher Broadford CE Scheme" },
@@ -105,13 +105,7 @@ export default config({
     },
   },
   storage: {
-    ...(process.env.NODE_ENV === "production"
-      ? ({
-          kind: "cloud",
-        } as const)
-      : ({
-          kind: "local",
-        } as const)),
+    kind: "cloud",
     media: { upload: uploadMediaToBlob },
   } as unknown as Config["storage"],
   collections: {
