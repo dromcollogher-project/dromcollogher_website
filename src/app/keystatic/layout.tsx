@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
-import { requireAdminPage } from "@/lib/admin-session";
+import { KeystaticLogoutSync } from "./KeystaticLogoutSync";
 
 export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-export default async function Layout({ children }: { children: ReactNode }) {
-  await requireAdminPage("/keystatic");
+export default function Layout({ children }: { children: ReactNode }) {
   return (
     <>
       <style>{`
@@ -19,6 +18,7 @@ export default async function Layout({ children }: { children: ReactNode }) {
           display: none !important;
         }
       `}</style>
+      <KeystaticLogoutSync />
       {children}
     </>
   );

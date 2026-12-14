@@ -3,7 +3,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { KeystaticPage } from "./keystatic";
-import { logoutAdmin } from "./actions";
 
 const singletonRoutes: Record<string, string> = {
   home: "/",
@@ -114,22 +113,10 @@ export default function KeystaticWithPreview() {
     refresh();
   }, [pathname, refresh]);
 
-  const logoutButton = (
-    <form action={logoutAdmin} className="fixed bottom-16 left-4 z-[9999]">
-      <button
-        type="submit"
-        className="rounded-full border border-border bg-background px-4 py-2 text-sm font-semibold text-foreground shadow-lg hover:bg-muted"
-      >
-        Logout
-      </button>
-    </form>
-  );
-
   if (!open) {
     return (
       <>
         <KeystaticPage />
-        {logoutButton}
         <button
           type="button"
           onClick={() => setOpen(true)}
@@ -145,7 +132,6 @@ export default function KeystaticWithPreview() {
     <div className="flex h-screen w-full">
       <div className="relative min-w-0 flex-1 overflow-hidden">
         <KeystaticPage />
-        {logoutButton}
       </div>
       <div
         role="separator"
